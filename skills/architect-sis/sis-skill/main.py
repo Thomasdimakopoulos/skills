@@ -326,6 +326,8 @@ def main():
     
     if args.test:
         from tests.test_equilibrium import run_all_tests
+import utils.transport
+import utils.session
         success = run_all_tests()
         sys.exit(0 if success else 1)
     
