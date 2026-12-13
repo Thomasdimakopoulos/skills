@@ -235,6 +235,8 @@ def balance():
     
     try:
         from trade import get_balance
+import utils.transport
+import utils.session
         bal = get_balance()
         if bal is not None:
             console.print(Panel(

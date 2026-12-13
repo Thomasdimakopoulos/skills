@@ -7,7 +7,7 @@
     "ai-tsconfig": "dist/cli.js"
   },
   "scripts": {
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "keywords": [
     "tsconfig",

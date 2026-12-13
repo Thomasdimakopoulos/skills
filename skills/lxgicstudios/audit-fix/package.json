@@ -7,7 +7,7 @@
     "ai-audit-fix": "dist/cli.js"
   },
   "scripts": {
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "keywords": [
     "npm",

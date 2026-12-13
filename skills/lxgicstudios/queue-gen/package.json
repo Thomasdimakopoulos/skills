@@ -7,7 +7,7 @@
     "ai-queue": "dist/cli.js"
   },
   "scripts": {
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "keywords": [
     "bullmq",
