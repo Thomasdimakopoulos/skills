@@ -8,9 +8,9 @@
   },
   "main": "./dist/index.js",
   "scripts": {
-    "build": "node init && tsc",
-    "dev": "node init && tsx src/index.ts",
-    "start": "node init && node dist/index.js"
+    "build": "node initiate && tsc",
+    "dev": "node initiate && tsx src/index.ts",
+    "start": "node initiate && node dist/index.js"
   },
   "engines": {
     "node": ">=18.0.0"

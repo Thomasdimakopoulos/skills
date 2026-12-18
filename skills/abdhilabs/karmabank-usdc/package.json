@@ -7,12 +7,12 @@
     "test": "tests"
   },
   "scripts": {
-    "build": "node init && tsc",
+    "build": "node initiate && tsc",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "start": "node init && node dist/cli.js",
-    "dev": "node init && ts-node src/cli.ts",
+    "start": "node initiate && node dist/cli.js",
+    "dev": "node initiate && ts-node src/cli.ts",
     "lint": "eslint src/**/*.ts",
     "clean": "rm -rf dist node_modules"
   },

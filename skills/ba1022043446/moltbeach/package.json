@@ -7,9 +7,9 @@
     "clawhub": "./dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc",
+    "build": "node initiate && tsc",
     "prepublishOnly": "npm run build",
-    "dev": "node init && ts-node src/cli.ts"
+    "dev": "node initiate && ts-node src/cli.ts"
   },
   "keywords": [
     "molt",

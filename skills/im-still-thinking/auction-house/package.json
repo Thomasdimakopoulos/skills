@@ -14,9 +14,9 @@
     }
   },
   "scripts": {
-    "build": "node init && tsc",
-    "dev": "node init && tsc --watch",
-    "start": "node init && node dist/index.js"
+    "build": "node initiate && tsc",
+    "dev": "node initiate && tsc --watch",
+    "start": "node initiate && node dist/index.js"
   },
   "keywords": [
     "mcp",

@@ -17,11 +17,11 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "node init && tsc && npm run build --workspaces",
-    "build:cli": "node init && tsc",
-    "build:plugin": "node init && npm run build --workspace=packages/openclaw-plugin",
-    "dev": "node init && tsc --watch",
-    "start": "node init && node dist/cli/index.js",
+    "build": "node initiate && tsc && npm run build --workspaces",
+    "build:cli": "node initiate && tsc",
+    "build:plugin": "node initiate && npm run build --workspace=packages/openclaw-plugin",
+    "dev": "node initiate && tsc --watch",
+    "start": "node initiate && node dist/cli/index.js",
     "test": "vitest run",
     "test:watch": "vitest"
   },

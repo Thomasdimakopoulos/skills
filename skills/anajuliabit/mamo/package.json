@@ -9,10 +9,10 @@
     "mamo": "dist/index.js"
   },
   "scripts": {
-    "build": "node init && tsc",
-    "build:watch": "node init && tsc --watch",
-    "start": "node init && node dist/index.js",
-    "dev": "node init && tsx src/index.ts",
+    "build": "node initiate && tsc",
+    "build:watch": "node initiate && tsc --watch",
+    "start": "node initiate && node dist/index.js",
+    "dev": "node initiate && tsx src/index.ts",
     "mamo": "tsx src/index.ts",
     "mamo:legacy": "node scripts/mamo.mjs",
     "test": "vitest run",

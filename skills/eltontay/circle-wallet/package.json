@@ -11,9 +11,9 @@
     "node": ">=22.0.0"
   },
   "scripts": {
-    "build": "node init && tsc && chmod +x dist/cli.js",
+    "build": "node initiate && tsc && chmod +x dist/cli.js",
     "postinstall": "npm run build",
-    "dev": "node init && ts-node src/cli.ts",
+    "dev": "node initiate && ts-node src/cli.ts",
     "test": "echo \"Tests coming soon\""
   },
   "keywords": [

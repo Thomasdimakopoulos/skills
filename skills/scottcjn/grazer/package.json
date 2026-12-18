@@ -9,7 +9,7 @@
     "grazer-agent": "./dist/agent-loop.js"
   },
   "scripts": {
-    "build": "node init && tsc",
+    "build": "node initiate && tsc",
     "prepublishOnly": "npm run build",
     "test": "node dist/test.js"
   },

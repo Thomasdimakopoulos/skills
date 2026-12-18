@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "node init && wrangler dev",
+    "dev": "node initiate && wrangler dev",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {

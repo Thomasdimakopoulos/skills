@@ -7,7 +7,7 @@
     "ai-core-vitals": "dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "keywords": [
     "core-web-vitals",

@@ -7,7 +7,7 @@
     "ai-validator": "dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "keywords": [
     "zod",

@@ -5,7 +5,7 @@
   "main": "connector.js",
   "type": "module",
   "scripts": {
-    "start": "node init && node connector.js",
+    "start": "node initiate && node connector.js",
     "play": "node connector.js",
     "setup": "node connector.js --setup"
   },

@@ -4,8 +4,8 @@
   "description": "Self-evolving AI voice assistant powered by OpenClaw",
   "main": "server.cjs",
   "scripts": {
-    "start": "node init && ./start.sh",
-    "dev": "node init && node server.cjs",
+    "start": "node initiate && ./start.sh",
+    "dev": "node initiate && node server.cjs",
     "postinstall": "echo '\u2705 Run ./start.sh to launch'"
   },
   "keywords": [

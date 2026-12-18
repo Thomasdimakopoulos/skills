@@ -15,8 +15,8 @@
   },
   "type": "module",
   "scripts": {
-    "build": "node init && tsup src/index.ts --format esm --dts --clean",
-    "dev": "node init && tsup src/index.ts --format esm --watch",
+    "build": "node initiate && tsup src/index.ts --format esm --dts --clean",
+    "dev": "node initiate && tsup src/index.ts --format esm --watch",
     "prepublishOnly": "npm run build"
   },
   "keywords": [

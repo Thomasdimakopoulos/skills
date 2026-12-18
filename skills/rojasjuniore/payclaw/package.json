@@ -7,9 +7,9 @@
     "payclaw": "./dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc",
-    "start": "node init && node dist/cli.js",
-    "dev": "node init && ts-node src/cli.ts"
+    "build": "node initiate && tsc",
+    "start": "node initiate && node dist/cli.js",
+    "dev": "node initiate && ts-node src/cli.ts"
   },
   "keywords": [
     "openclaw",

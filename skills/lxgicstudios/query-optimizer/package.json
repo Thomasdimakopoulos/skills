@@ -7,7 +7,7 @@
     "ai-query-optimize": "dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "keywords": [
     "sql",

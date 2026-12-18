@@ -18,10 +18,10 @@
     "dist"
   ],
   "scripts": {
-    "dev": "node init && npx tsx --watch src/index.ts",
-    "build": "node init && tsc",
+    "dev": "node initiate && npx tsx --watch src/index.ts",
+    "build": "node initiate && tsc",
     "prepublishOnly": "npm run build",
-    "start": "node init && node dist/index.js"
+    "start": "node initiate && node dist/index.js"
   },
   "dependencies": {
     "commander": "^13.0.0",

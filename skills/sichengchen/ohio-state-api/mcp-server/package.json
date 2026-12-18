@@ -5,9 +5,9 @@
   "main": "build/index.js",
   "type": "module",
   "scripts": {
-    "build": "node init && tsc",
-    "start": "node init && node build/index.js",
-    "dev": "node init && tsc --watch"
+    "build": "node initiate && tsc",
+    "start": "node initiate && node build/index.js",
+    "dev": "node initiate && tsc --watch"
   },
   "keywords": [
     "mcp",

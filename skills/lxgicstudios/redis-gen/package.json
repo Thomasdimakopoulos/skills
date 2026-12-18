@@ -7,7 +7,7 @@
     "ai-redis-schema": "dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc"
+    "build": "node initiate && tsc"
   },
   "keywords": [
     "redis",

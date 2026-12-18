@@ -11,7 +11,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "node init && tsc",
+    "build": "node initiate && tsc",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",

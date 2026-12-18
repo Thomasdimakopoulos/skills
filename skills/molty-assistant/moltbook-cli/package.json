@@ -8,9 +8,9 @@
   },
   "type": "module",
   "scripts": {
-    "build": "node init && tsc",
-    "start": "node init && node dist/index.js",
-    "dev": "node init && tsx src/index.ts"
+    "build": "node initiate && tsc",
+    "start": "node initiate && node dist/index.js",
+    "dev": "node initiate && tsx src/index.ts"
   },
   "keywords": [
     "moltbook",

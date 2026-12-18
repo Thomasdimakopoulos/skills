@@ -8,9 +8,9 @@
     "hevy": "./dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsc",
-    "dev": "node init && tsc --watch",
-    "start": "node init && node dist/cli.js"
+    "build": "node initiate && tsc",
+    "dev": "node initiate && tsc --watch",
+    "start": "node initiate && node dist/cli.js"
   },
   "dependencies": {
     "commander": "^12.1.0"
