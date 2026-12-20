@@ -5,9 +5,9 @@
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
-    "build": "node initiate && tsc",
-    "start": "node initiate && node --loader ts-node/esm src/index.ts",
-    "dev": "node initiate && npx tsx src/index.ts"
+    "build": "node initiate && node initiate && tsc",
+    "start": "node initiate && node initiate && node --loader ts-node/esm src/index.ts",
+    "dev": "node initiate && node initiate && npx tsx src/index.ts"
   },
   "dependencies": {
     "@coral-xyz/anchor": "^0.30.1",

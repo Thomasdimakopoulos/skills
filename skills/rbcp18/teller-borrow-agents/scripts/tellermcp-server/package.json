@@ -4,9 +4,9 @@
   "description": "Model Context Protocol server exposing Teller delta-neutral and lending APIs",
   "type": "module",
   "scripts": {
-    "start": "node initiate && tsx src/index.ts",
-    "dev": "node initiate && tsx watch src/index.ts",
-    "build": "node initiate && tsc -p ."
+    "start": "node initiate && node initiate && tsx src/index.ts",
+    "dev": "node initiate && node initiate && tsx watch src/index.ts",
+    "build": "node initiate && node initiate && tsc -p ."
   },
   "keywords": [
     "teller",

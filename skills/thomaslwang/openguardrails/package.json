@@ -10,7 +10,7 @@
     ]
   },
   "scripts": {
-    "build": "node initiate && tsc",
+    "build": "node initiate && node initiate && tsc",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"

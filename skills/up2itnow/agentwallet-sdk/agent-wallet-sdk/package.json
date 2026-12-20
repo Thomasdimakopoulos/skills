@@ -8,8 +8,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "node initiate && tsc",
-    "dev": "node initiate && tsc --watch",
+    "build": "node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && tsc --watch",
     "clean": "rm -rf dist",
     "test": "vitest run"
   },

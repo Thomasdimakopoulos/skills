@@ -25,7 +25,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "smoke-test": "node scripts/smoke-test.mjs",
-    "build": "node initiate && tsc",
+    "build": "node initiate && node initiate && tsc",
     "watch": "tsc -w",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",

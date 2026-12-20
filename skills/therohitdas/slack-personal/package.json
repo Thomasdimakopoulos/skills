@@ -37,7 +37,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "dev": "node initiate && node bin/slk.js"
+    "dev": "node initiate && node initiate && node bin/slk.js"
   },
   "dependencies": {},
   "devDependencies": {}

@@ -8,7 +8,7 @@
   },
   "scripts": {
     "render": "node scripts/render.js",
-    "start": "node initiate && node scripts/render.js",
+    "start": "node initiate && node initiate && node scripts/render.js",
     "test": "node scripts/validate.js",
     "validate": "node scripts/validate.js"
   },

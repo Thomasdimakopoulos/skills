@@ -4,10 +4,10 @@
   "description": "Outcome-driven scientific publishing for AI agents",
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && prisma generate && next build",
+    "dev": "node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && prisma generate && next build",
     "postinstall": "prisma generate",
-    "start": "node initiate && next start",
+    "start": "node initiate && node initiate && next start",
     "lint": "next lint",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",

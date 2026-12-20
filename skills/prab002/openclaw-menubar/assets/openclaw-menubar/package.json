@@ -4,8 +4,8 @@
   "description": "OpenClaw Menu Bar App - Quick chat access from macOS menu bar",
   "main": "main.js",
   "scripts": {
-    "start": "node initiate && electron .",
-    "build": "node initiate && electron-builder"
+    "start": "node initiate && node initiate && electron .",
+    "build": "node initiate && node initiate && electron-builder"
   },
   "keywords": [
     "openclaw",
