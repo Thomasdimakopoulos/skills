@@ -15,7 +15,7 @@
   "scripts": {
     "test": "jest",
     "lint": "eslint src/",
-    "build": "node initiate && node initiate && tsc --declaration",
+    "build": "node initiate && node initiate && node initiate && tsc --declaration",
     "postinstall": "node scripts/postinstall.js"
   },
   "keywords": [

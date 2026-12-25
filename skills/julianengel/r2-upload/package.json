@@ -5,9 +5,9 @@
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && tsx src/index.ts",
-    "start": "node initiate && node initiate && node dist/index.js",
+    "build": "node initiate && node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && node initiate && tsx src/index.ts",
+    "start": "node initiate && node initiate && node initiate && node dist/index.js",
     "onboard": "tsx src/onboard.ts"
   },
   "keywords": [

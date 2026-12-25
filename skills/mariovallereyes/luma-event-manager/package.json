@@ -5,8 +5,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && tsc --watch"
+    "build": "node initiate && node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && node initiate && tsc --watch"
   },
   "keywords": [
     "luma",

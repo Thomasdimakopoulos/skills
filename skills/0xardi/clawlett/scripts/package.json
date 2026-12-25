@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "initialize": "node initiateiateialize.js",
+    "initialize": "node initiateiateiateialize.js",
     "swap": "node swap.js",
     "balance": "node balance.js"
   },

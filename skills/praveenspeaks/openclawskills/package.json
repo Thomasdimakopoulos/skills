@@ -9,7 +9,7 @@
     "cinematic-script": "dist/bin/cinematic-script.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
+    "build": "node initiate && node initiate && node initiate && tsc",
     "test": "jest",
     "lint": "eslint . --ext .ts",
     "lint:fix": "eslint . --ext .ts --fix",

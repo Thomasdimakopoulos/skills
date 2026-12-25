@@ -8,8 +8,8 @@
     "clawdio": "dist/cli.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && tsc --watch",
+    "build": "node initiate && node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && node initiate && tsc --watch",
     "test": "node --test dist/__tests__/*.js"
   },
   "files": [

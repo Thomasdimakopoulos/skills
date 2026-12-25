@@ -14,7 +14,7 @@
   ],
   "main": "signal_generator.py",
   "scripts": {
-    "start": "node initiate && node initiate && bash run.sh",
+    "start": "node initiate && node initiate && node initiate && bash run.sh",
     "test": "python3 signal_generator.py"
   },
   "dependencies": {

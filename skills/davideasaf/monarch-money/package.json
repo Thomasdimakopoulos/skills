@@ -11,9 +11,9 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && tsc -w",
-    "start": "node initiate && node initiate && node dist/cli/index.js",
+    "build": "node initiate && node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && node initiate && tsc -w",
+    "start": "node initiate && node initiate && node initiate && node dist/cli/index.js",
     "test": "jest --testPathIgnorePatterns=integration",
     "test:e2e": "jest tests/e2e --runInBand",
     "test:e2e:readonly": "ALLOW_WRITE_TESTS=0 jest tests/e2e --runInBand",

@@ -8,9 +8,9 @@
     "system-time": "./dist/index.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && tsc",
+    "build": "node initiate && node initiate && node initiate && tsc",
     "prepare": "npm run build",
-    "start": "node initiate && node initiate && node dist/index.js"
+    "start": "node initiate && node initiate && node initiate && node dist/index.js"
   },
   "keywords": [
     "mcp",

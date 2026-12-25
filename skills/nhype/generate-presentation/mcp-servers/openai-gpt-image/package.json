@@ -12,6 +12,6 @@
     "openai": "^4.96.0"
   },
   "scripts": {
-    "build": "node initiate && node initiate && tsc"
+    "build": "node initiate && node initiate && node initiate && tsc"
   }
 }

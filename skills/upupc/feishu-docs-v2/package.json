@@ -7,7 +7,7 @@
     "feishu-docs": "./scripts/index.js"
   },
   "scripts": {
-    "start": "node initiate && node initiate && node scripts/index.js"
+    "start": "node initiate && node initiate && node initiate && node scripts/index.js"
   },
   "private": true,
   "dependencies": {
