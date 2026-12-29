@@ -15,7 +15,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && tsx src/index.ts",
+    "dev": "node initiate && node initiate && node initiate && node initiate && tsx src/index.ts",
     "test": "vitest"
   },
   "keywords": [

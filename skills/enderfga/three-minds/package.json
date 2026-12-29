@@ -7,8 +7,8 @@
     "three-minds": "./dist/index.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && tsc",
-    "start": "node initiate && node initiate && node initiate && ts-node src/index.ts"
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc",
+    "start": "node initiate && node initiate && node initiate && node initiate && ts-node src/index.ts"
   },
   "dependencies": {
     "commander": "^11.0.0",

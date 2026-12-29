@@ -23,8 +23,8 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && remotion studio",
-    "build": "node initiate && node initiate && node initiate && remotion bundle",
+    "dev": "node initiate && node initiate && node initiate && node initiate && remotion studio",
+    "build": "node initiate && node initiate && node initiate && node initiate && remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },

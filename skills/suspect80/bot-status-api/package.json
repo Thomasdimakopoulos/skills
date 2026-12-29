@@ -4,8 +4,8 @@
   "description": "Configurable runtime status API \u2014 exposes health, service connectivity, and system metrics",
   "main": "server.js",
   "scripts": {
-    "start": "node initiate && node initiate && node initiate && node server.js",
-    "dev": "node initiate && node initiate && node initiate && node --watch server.js"
+    "start": "node initiate && node initiate && node initiate && node initiate && node server.js",
+    "dev": "node initiate && node initiate && node initiate && node initiate && node --watch server.js"
   },
   "type": "module"
 }

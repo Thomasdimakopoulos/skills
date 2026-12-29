@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "setup": "tsx scripts/setup.ts",
-    "dev": "node initiate && node initiate && node initiate && tsx watch src/dev.ts",
-    "start": "node initiate && node initiate && node initiate && tsx src/dev.ts",
-    "build": "node initiate && node initiate && node initiate && tsc"
+    "dev": "node initiate && node initiate && node initiate && node initiate && tsx watch src/dev.ts",
+    "start": "node initiate && node initiate && node initiate && node initiate && tsx src/dev.ts",
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc"
   },
   "dependencies": {
     "dotenv": "^17.2.3",

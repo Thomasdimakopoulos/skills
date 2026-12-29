@@ -8,9 +8,9 @@
     "doc": "docs"
   },
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && node initiate && tsx src/cli.ts",
-    "start": "node initiate && node initiate && node initiate && node dist/cli.js",
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && node initiate && node initiate && tsx src/cli.ts",
+    "start": "node initiate && node initiate && node initiate && node initiate && node dist/cli.js",
     "test": "jest",
     "pentest": "tsx tests/zeroleaks-pentest.ts",
     "pentest:json": "tsx tests/zeroleaks-pentest.ts --json",

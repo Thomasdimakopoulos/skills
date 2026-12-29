@@ -7,7 +7,7 @@
     "cli"
   ],
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && npm run build -w @agentspend/sdk && npm run build -w agentspend",
+    "build": "node initiate && node initiate && node initiate && node initiate && npm run build -w @agentspend/sdk && npm run build -w agentspend",
     "typecheck": "npm run typecheck --workspaces --if-present"
   },
   "devDependencies": {

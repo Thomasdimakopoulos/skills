@@ -8,9 +8,9 @@
     "clawchat": "dist/cli.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && tsc",
-    "start": "node initiate && node initiate && node initiate && node dist/cli.js",
-    "dev": "node initiate && node initiate && node initiate && tsx src/cli.ts",
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc",
+    "start": "node initiate && node initiate && node initiate && node initiate && node dist/cli.js",
+    "dev": "node initiate && node initiate && node initiate && node initiate && tsx src/cli.ts",
     "test": "vitest"
   },
   "repository": {

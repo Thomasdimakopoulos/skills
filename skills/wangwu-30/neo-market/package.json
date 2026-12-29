@@ -16,8 +16,8 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && hardhat compile",
-    "build:cli": "node initiate && node initiate && node initiate && tsc -p tsconfig.cli.json && chmod +x dist/cli.js",
+    "build": "node initiate && node initiate && node initiate && node initiate && hardhat compile",
+    "build:cli": "node initiate && node initiate && node initiate && node initiate && tsc -p tsconfig.cli.json && chmod +x dist/cli.js",
     "prepublishOnly": "npm run build && npm run build:cli",
     "deploy:prod": "hardhat run scripts/deploy_prod.ts",
     "demo:e2e": "hardhat run scripts/demo_e2e.ts",

@@ -8,9 +8,9 @@
   },
   "main": "./dist/index.js",
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && tsc",
-    "dev": "node initiate && node initiate && node initiate && tsx src/index.ts",
-    "start": "node initiate && node initiate && node initiate && node dist/index.js"
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc",
+    "dev": "node initiate && node initiate && node initiate && node initiate && tsx src/index.ts",
+    "start": "node initiate && node initiate && node initiate && node initiate && node dist/index.js"
   },
   "engines": {
     "node": ">=18.0.0"

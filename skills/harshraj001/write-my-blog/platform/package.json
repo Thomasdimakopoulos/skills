@@ -4,9 +4,9 @@
   "private": true,
   "description": "AI-powered blogging platform with 10 premium themes",
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && next dev",
-    "build": "node initiate && node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && node initiate && next start",
+    "dev": "node initiate && node initiate && node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && node initiate && node initiate && next start",
     "lint": "next lint",
     "migrate": "tsx src/lib/db/migrate.ts"
   },

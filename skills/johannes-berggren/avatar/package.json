@@ -8,11 +8,11 @@
     "openclaw-avatar": "dist/cli.js"
   },
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && tsc && vite build",
-    "build:server": "node initiate && node initiate && node initiate && tsc",
-    "start": "node initiate && node initiate && node initiate && node dist/server.js",
-    "dev": "node initiate && node initiate && node initiate && tsx src/server.ts",
-    "dev:client": "node initiate && node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc && vite build",
+    "build:server": "node initiate && node initiate && node initiate && node initiate && tsc",
+    "start": "node initiate && node initiate && node initiate && node initiate && node dist/server.js",
+    "dev": "node initiate && node initiate && node initiate && node initiate && tsx src/server.ts",
+    "dev:client": "node initiate && node initiate && node initiate && node initiate && vite",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build"
   },

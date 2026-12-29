@@ -12,7 +12,7 @@
     "bin"
   ],
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && tsc",
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
